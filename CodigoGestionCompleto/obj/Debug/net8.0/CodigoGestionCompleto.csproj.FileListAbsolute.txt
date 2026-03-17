@@ -1,0 +1,14 @@
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\bin\Debug\net8.0\CodigoGestionCompleto.exe
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\bin\Debug\net8.0\CodigoGestionCompleto.deps.json
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\bin\Debug\net8.0\CodigoGestionCompleto.runtimeconfig.json
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\bin\Debug\net8.0\CodigoGestionCompleto.dll
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\bin\Debug\net8.0\CodigoGestionCompleto.pdb
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\CodigoGestionCompleto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\CodigoGestionCompleto.AssemblyInfoInputs.cache
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\CodigoGestionCompleto.AssemblyInfo.cs
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\CodigoGestionCompleto.csproj.CoreCompileInputs.cache
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\CodigoGestionCompleto.dll
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\refint\CodigoGestionCompleto.dll
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\CodigoGestionCompleto.pdb
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\CodigoGestionCompleto.genruntimeconfig.cache
+C:\Users\MARNAFER\source\repos\CodigoGestionCompleto\CodigoGestionCompleto\obj\Debug\net8.0\ref\CodigoGestionCompleto.dll
